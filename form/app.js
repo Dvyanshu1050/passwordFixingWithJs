@@ -1,0 +1,65 @@
+// let input= document.querySelector("#input")
+// let nam=document.getElementById("header")
+// input.addEventListener("input",(e)=>{
+// nam.innerText=e.target.value
+
+// })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
